@@ -19,7 +19,3 @@ I work at the intersection of data, UX, and technology, with a growing focus on 
 - 🔁 Agile / Scrum  
 - 📊 Analytics & reporting  
 - ⚡ AI productivity tools  
-
-### 🔗 Let’s connect
-- 💼 LinkedIn: *(add link)*  
-- 📬 Email: *(add email)*  
