@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I’m 👋
 
-<!--
-**Ork18-creator/Ork18-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a product & business analyst who enjoys turning messy problems into clear, usable solutions 🧠  
+I work at the intersection of data, UX, and technology, with a growing focus on AI-powered products 🤖
 
-Here are some ideas to get you started:
+### 💼 What I do
+- 📊 Build and improve data-driven products  
+- 🧩 Translate business needs into clear requirements  
+- 🤝 Collaborate with engineers, designers, and stakeholders  
+- ⚙️ Explore AI tools, automation, and smart workflows  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently exploring
+- 🤖 AI features and integrations  
+- 📈 Product analytics and experimentation  
+- 🎯 Better UX and decision-making  
+
+### 🛠️ Tech & tools
+- 🐍 Python (basics) | 🧮 SQL  
+- 🔁 Agile / Scrum  
+- 📊 Analytics & reporting  
+- ⚡ AI productivity tools  
+
+### 🔗 Let’s connect
+- 💼 LinkedIn: *(add link)*  
+- 📬 Email: *(add email)*  
